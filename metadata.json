@@ -1,0 +1,6 @@
+{
+  "name": "ClassPulse AI",
+  "description": "A privacy-preserving multimodal attendance and classroom engagement intelligence platform for colleges.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
